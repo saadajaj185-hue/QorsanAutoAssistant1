@@ -1,0 +1,8 @@
+Project package: com.qorsan.autoreader
+App label: مساعد قرصان المعرفة
+Database records: 3484
+Categories: 10
+OCR language: Arabic (ara)
+Capture method: MediaProjection foreground service
+Overlay method: TYPE_APPLICATION_OVERLAY
+Build workflow: .github/workflows/build-apk.yml
